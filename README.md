@@ -70,7 +70,7 @@ csharp-practice-lab/
 
 ```mermaid
 flowchart LR
-    Z1[" 1<br/>дни 1–2<br/>Команда и бронь"] --> Z2["Занятие 2<br/>дни 2–3<br/>Репозиторий и PLAN.md"]
+    Z1[" 1<br/>дни 1–2<br/>Команда и бронь"] --> Z2[" 2<br/>дни 2–3<br/>Репозиторий и PLAN.md"]
     Z2 --> Z3[" 3<br/>дни 4–5<br/>STORIES.md<br/>ARCHITECTURE.md"]
     Z3 --> Z4[" 4<br/>дни 6–9<br/>Скелет, фичи, тесты<br/>ревью кода"]
     Z4 --> Z5[" 5<br/>день 10<br/>README и презентация"]
